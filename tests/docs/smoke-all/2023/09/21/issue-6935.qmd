@@ -9,7 +9,8 @@ _quarto:
           - "[>] This is a callout"
           - "[>] \\[[!]NOTE\\]"
           - "[>] \\[[!]IMPORTANT\\]"
-        - ["<div>"]
+          - "[>] This is a plain callout"
+        - ["<div>", '\[!NONE\]']
 ---
 
 ::: {.callout-note}
@@ -24,5 +25,11 @@ This is a callout
 ::: {.callout-important}
 
 This is a callout without a title.
+
+:::
+
+::: {.callout}
+
+This is a plain callout
 
 :::
